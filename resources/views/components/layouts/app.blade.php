@@ -28,7 +28,7 @@
         <div class="sidebar-header position-relative">
           <div class="d-flex justify-content-between align-items-center">
             <div class="logo">
-              <a href="{{ route('dashboard') }}" wire:navigate>SMAN 9</a>
+              <a href="{{ route('dashboard') }}" wire:navigate>SMAN 7 Depok</a>
             </div>
             <div class="theme-toggle d-flex gap-2 align-items-center mt-2">
               <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true"
@@ -160,13 +160,13 @@
       <footer>
         <div class="footer clearfix mb-0 text-muted">
           <div class="float-start">
-            <p>2023 &copy; Mazer</p>
+            <p>2025 &copy; Mazer</p>
           </div>
           <div class="float-end">
             <p>
               Crafted with
               <span class="text-danger"><i class="bi bi-heart-fill icon-mid"></i></span>
-              by <a href="https://saugi.me">Saugi</a>
+              by <a href="https://saugi.me">khairul</a>
             </p>
           </div>
         </div>

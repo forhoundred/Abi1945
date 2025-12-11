@@ -9,11 +9,10 @@
 
     <style>
         body {
-            background: url('{{ asset('school-bg.jpg') }}') center/cover no-repeat fixed;
+            background: url('{{ asset('bg-sekolah.jpeg') }}') center/cover no-repeat fixed;
             background-attachment: fixed;
         }
 
-        /* Overlay gelap di seluruh halaman agar teks tidak hilang */
         body::before {
             content: "";
             position: fixed;
@@ -21,9 +20,9 @@
             background: rgba(0, 0, 0, 0.55);
             z-index: -1;
         }
+
         .hero {
             position: relative;
-            
             min-height: 55vh;
             display: flex;
             flex-direction: column;
@@ -73,9 +72,9 @@
 <body>
 
     {{-- NAVBAR --}}
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+<nav class="navbar navbar-expand-lg navbar-dark shadow-sm" style="background-color: #009e60;">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="/">SMA Negeri 9</a>
+            <a class="navbar-brand fw-bold" href="/">SMA Negeri 7 Depok</a>
 
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
@@ -95,18 +94,26 @@
     </nav>
 
     {{-- HERO --}}
-    <section class="hero">
-        <img src="{{ asset('logo-sekolah.png') }}" class="hero-logo" alt="Logo Sekolah">
-        <div class="typing">Selamat Datang di Website Resmi SMA Negeri 9 Kota Bogor</div>
-    </section>
+  <section class="hero text-center">
+    <img src="{{ asset('logo-sekolah.png') }}" class="hero-logo" alt="Logo Sekolah">
+
+    <div class="hero-title" style="color: #FFD700; font-size: 38px; font-weight: 700;">
+        Selamat Datang di Website
+    </div>
+
+    <div class="hero-subtitle" style="color:  #00FF66; font-size: 48px; font-weight: 800; margin-top: -5px;">
+        SMA Negeri 7 Depok
+    </div>
+</section>
+
 
     {{-- KONTEN --}}
     <main class="bg-transparent mt-n5">
         {{ $slot }}
     </main>
 
-    <footer class="bg-primary text-light text-center py-3 mt-5">
-        <small>© {{ date('Y') }} SMA Negeri 9 Kota Bogor — Semua Hak Dilindungi</small>
+ <footer class="text-light text-center py-3 mt-5" style="background-color: #009e60;">
+        <small>© {{ date('Y') }} SMA Negeri 7 Depok — Semua Hak Dilindungi</small>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>

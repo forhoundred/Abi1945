@@ -1,12 +1,10 @@
 <x-layouts.homepage title="Biodata Sekolah">
 
     <style>
-        /* Efek hover card */
         .bio-card {
             transition: all 0.3s ease;
             border-radius: 14px;
         }
-
         .bio-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
@@ -18,23 +16,20 @@
 
         <div class="row g-4">
 
-            {{-- Nama Sekolah --}}
             <div class="col-md-6 col-lg-4">
                 <div class="card shadow bio-card p-3">
                     <h5 class="fw-semibold">Nama Sekolah</h5>
-                    <p class="mb-0">SMA Negeri 9 Kota Bogor</p>
+                    <p class="mb-0">SMA Negeri 7 Depok</p>
                 </div>
             </div>
 
-            {{-- Alamat --}}
             <div class="col-md-6 col-lg-4">
                 <div class="card shadow bio-card p-3">
-                    <h5 class="fw-semibold">Alamat</h5>
-                    <p class="mb-0"> Jln Kartini No. 1, Kecamatan Bogor Tengah, Kota Bogor.</p>
+                    <h5 class="fw-semibold">Alamat Sekolah</h5>
+                    <p class="mb-0">Jl. Masjid Al-Amsir, Leuwinanggung, Kec. Tapos, Kota Depok, Jawa Barat 16456</p>
                 </div>
             </div>
 
-            {{-- Akreditasi --}}
             <div class="col-md-6 col-lg-4">
                 <div class="card shadow bio-card p-3">
                     <h5 class="fw-semibold">Akreditasi</h5>
@@ -42,33 +37,27 @@
                 </div>
             </div>
 
-            {{-- Kepala Sekolah --}}
             <div class="col-md-6 col-lg-4">
                 <div class="card shadow bio-card p-3">
-                    <h5 class="fw-semibold">Kepala Sekolah</h5>
-                    <p class="mb-0">Ibu Rini Listari, S.Pd., M.Pd.</p>
-                </div>
-            </div>
-
-            {{-- Gedung Sekolah --}}
-            <div class="col-md-6 col-lg-4">
-                <div class="card shadow bio-card p-3">
-                    <h5 class="fw-semibold">Gedung Sekolah 1</h5>
-                    <p class="mb-0">
-                        Gedung Mantarena, berlokasi di Jalan Mantarena No. 10.
-                    </p>
+                    <h5 class="fw-semibold">Didirikan</h5>
+                    <p class="mb-0">24 Juni 2010</p>
                 </div>
             </div>
 
             <div class="col-md-6 col-lg-4">
                 <div class="card shadow bio-card p-3">
-                    <h5 class="fw-semibold">Gedung Sekolah 2</h5>
-                    <p class="mb-0">
-                        Gedung Kartini, berlokasi di Jalan Kartini No. 1.
-                    </p>
+                    <h5 class="fw-semibold">Nomor Pondok Sekolah Nasional</h5>
+                    <p class="mb-0">20268524</p>
                 </div>
             </div>
 
+            <div class="col-md-6 col-lg-4">
+                <div class="card shadow bio-card p-3">
+                    <h5 class="fw-semibold">Program Penjurusan</h5>
+                    <p class="mb-0">Ilmu Pengetahuan Alam</p>
+                    <p class="mb-0">Ilmu Pengetahuan Sosial</p>
+                </div>
+            </div>
 
         </div>
 

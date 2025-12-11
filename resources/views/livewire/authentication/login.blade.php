@@ -3,8 +3,8 @@
     <div class="row h-100">
       <div class="col-lg-5 col-12">
         <div id="auth-left">
-          <h1 class="auth-title">Log in.</h1>
-          <p class="auth-subtitle mb-5">Log in untuk melanjutkan ke dalam dashboard.</p>
+          <h1 class="auth-title">Login</h1>
+          <p class="auth-subtitle mb-5">Masuk untuk mengakses layanan dan informasi sekolah secara lengkap.</p>
 
           @if (session('error'))
           <div class="alert alert-warning alert-dismissible fade show" role="alert">
@@ -64,8 +64,25 @@
       </div>
 
       {{-- Right Column --}}
-      <div class="col-lg-7 d-none d-lg-block">
-        <div id="auth-right"></div>
+ <div class="col-lg-7 d-none d-lg-block">
+    <div id="auth-right">
+        <div class="auth-right-content">
+            <img src="{{ asset('logo-sekolah.png') }}" 
+                 alt="Logo SMA Negeri 7 Depok"
+                 class="school-logo">
+
+            <h2 class="school-name">
+                SMA Negeri 7 Depok
+            </h2>
+
+            <p class="school-vision">
+                “Terwujudnya peserta didik yang religius, berkarakter unggul, dan berwawasan lingkungan.”
+            </p>
+        </div>
+    </div>
+</div>
+
+
       </div>
     </div>
   </div>
